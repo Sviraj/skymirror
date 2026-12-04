@@ -81,7 +81,7 @@ const photos = [
   },
   {
     id: 11,
-    caption: "Bedroom details and space to settle in",
+    caption: "Bedroom details and free space to settle in",
     category: "Interiors",
   },
   {
