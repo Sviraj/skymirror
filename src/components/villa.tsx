@@ -494,7 +494,7 @@ export default function Villa({
               <p>
                 <strong>A note about our home.</strong> Your stay is on the
                 fully completed ground floor. The upper floors of our
-                five-storey villa are unfinished. CCTV operates 24/7 in
+                five-storey villa are unfinished yet. CCTV operates 24/7 in
                 designated areas.{" "}
                 <a href="#details">
                   More to know <ArrowUpRight size={13} />
