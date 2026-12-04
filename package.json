@@ -2,6 +2,12 @@
   "name": "skymirror",
   "version": "0.1.0",
   "private": true,
+  "devEngines": {
+    "packageManager": {
+      "name": "npm",
+      "version": ">=8.12.1"
+    }
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -23,6 +29,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.4.3",
+    "turbo": "2.11.7",
     "typescript": "^5"
   }
 }
